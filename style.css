@@ -1,0 +1,74 @@
+
+.app{
+    width: 1000px;
+    height: 100px;
+    background: yellow;
+    float:left;
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.app2{
+    width: 750px;
+    height: 250px;
+    background: blue;
+    float:left;
+    margin-left: 255px;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+.app3{
+    width: 228px;
+    height: 250px;
+    background:red ;
+    float:left;
+    margin-left: 255px;
+       margin-top: 25px;
+    margin-bottom: 5px;
+margin-inline-start: 20px;
+}
+
+.app4{
+    width: 230px;
+    height: 150px;
+    background: green;
+    float:left;
+    margin-left: 255px;
+    margin-top: 90px;
+    margin-bottom: 5px;
+}
+
+.app5{
+    width: 295px;
+    height: 200px;
+    background: purple;
+    float:left;
+    margin-left: 75px;
+    margin-right: 40px;
+    margin-top: 75px;
+    margin-bottom: 5px;
+}
+
+.app6{
+    width: 340px;
+    height: 200px;
+    background: orange ;
+    float:left;
+    margin-right: 100px;
+       margin-top: 85px;
+       margin-inline-start: 20px;
+}
+
+.app7{
+    width: 1000px;
+    height: 100px;
+    background:black;
+    float:left;
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+}
